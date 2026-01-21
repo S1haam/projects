@@ -1,0 +1,308 @@
+/* global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* body*/
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f3f4f6, #eef2f3);
+  color: #1f2937;
+}
+
+/* navigation bar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2.5rem;
+  background: #0f766e;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  border-bottom: 2px solid #16a085; /* slightly lighter teal */
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #ecfeff;
+}
+
+/* navigation buttons */
+.nav-links button {
+  background: rgba(22, 160, 133, 0.15);
+  border: 1px solid rgba(22, 160, 133, 0.4);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ecfeff;
+  padding: 0.55rem 0.9rem;
+  margin-left: 0.6rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nav-links button:hover {
+  background: rgba(22, 160, 133, 0.3);
+  transform: translateY(-1px);
+}
+
+/* main layout */
+main {
+  max-width: 980px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+/* section cards */
+main section {
+  background: #f9fafb;
+  border-radius: 24px;
+  padding: 2.5rem;
+  margin-bottom: 2.5rem;
+  border: 1px solid #16a085; /* colored border instead of gray */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* secondary button for login card */
+.signup-butt {
+  background: linear-gradient(135deg, #0e573f, #059669); /* teal gradient */
+  color: #ecfeff; /* text color */
+  font-size: 0.85rem; /* slightly larger for prominence */
+  font-weight: 350;
+  padding: 0.5rem 1rem; /* bigger padding to make it feel like a proper button */
+  border-radius: 10px;
+  border: 1px solid #16a085; /* subtle teal border */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 1.2rem auto 0 auto; /* centered under form */
+  text-align: center;
+}
+
+.signup-butt:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(23, 122, 89, 0.45);
+}
+
+.signup-butt:active {
+  transform: translateY(0) scale(1);
+}
+
+/* hide sections */
+.hidden {
+  display: none;
+}
+
+/* headings */
+h2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #0f766e;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #334155;
+  margin: 2rem 0 1rem;
+}
+
+/* paragraph text */
+p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #475569;
+  max-width: 70ch;
+  margin: 0.5rem auto;
+  text-align: center;
+}
+
+/* home description */
+.home-description {
+  font-size: 1.05rem;
+  margin-top: 1.5rem;
+}
+
+.home-description a {
+  color: #0f766e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-description a:hover {
+  text-decoration: underline;
+}
+
+/* forms */
+form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 22px;
+  border: 1px solid #16a085; /* teal border for forms */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  margin-top: 1.5rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  border: 1px solid #38b2ac; /* lighter teal for inputs */
+  font-size: 1rem;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.25);
+  outline: none;
+}
+
+/* primary buttons */
+form button {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #ecfeff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 1px solid #16a085; /* subtle border to match gradient */
+  padding: 0.9rem;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 35px rgba(15, 118, 110, 0.45);
+}
+
+/* posts */
+.post {
+  background: #ffffff;
+  padding: 1.7rem;
+  border-radius: 22px;
+  margin-bottom: 1.6rem;
+  border: 1px solid #16a085; /* teal border for posts */
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.post strong {
+  color: #0f766e;
+  font-weight: 800;
+}
+
+.post p {
+  text-align: left;
+  margin-top: 0.6rem;
+}
+
+/* follow buttons */
+.post button {
+  float: right;
+  background: #0f766e;
+  color: #ecfeff;
+  border: 1px solid #16a085;
+  padding: 0.45rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.post button:hover {
+  background: #115e59;
+  transform: scale(1.05);
+}
+
+.post button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* profile stats */
+#profile-stats {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+#profile-stats div {
+  flex: 1;
+  padding: 1.4rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #334155, #1f2937);
+  color: #f9fafb;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid #0f766e; /* subtle colored border */
+}
+
+/* message box */
+#message-box {
+  position: fixed;
+  top: 1.2rem;
+  right: 1.2rem;
+  padding: 0.9rem 1.4rem;
+  border-radius: 14px;
+  background: #ecfeff;
+  color: #0f766e;
+  font-weight: 700;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid #16a085;
+  z-index: 200;
+}
+
+#message-box.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+/* responsive layout */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main {
+    margin: 1.5rem;
+    padding: 1.2rem;
+  }
+
+  #profile-stats {
+    flex-direction: column;
+  }
+}

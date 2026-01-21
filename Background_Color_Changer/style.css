@@ -1,0 +1,29 @@
+/* basic page setup */
+body {
+  text-align: center; /* keeps everything nicely centered */
+  font-family: arial, helvetica, sans-serif; /* simple and clean font */
+  margin-top: 50px; /* a bit of space from the top so it’s not cramped */
+}
+
+/* button styling */
+button {
+  padding: 10px 20px; /* space inside the button */
+  font-size: 16px; /* easy to read text size */
+  border: none; /* removes the default border */
+  border-radius: 8px; /* makes the corners rounded */
+  background-color: #333; /* dark background color */
+  color: white; /* white text for contrast */
+  cursor: pointer; /* makes the mouse a pointer when hovering */
+  transition: background 0.3s; /* smooth hover effect */
+}
+
+/* what happens when you hover over the button */
+button:hover {
+  background-color: #555; /* slightly lighter color to show it’s active */
+}
+
+/* styling for the color text */
+#color-code {
+  font-weight: bold; /* makes it stand out */
+  color: #333; /* dark gray so it’s easy to read */
+}

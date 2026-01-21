@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rankings</title>
+    <!-- google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- game logo -->
+    <img
+      id="image"
+      class="image"
+      src="https://images.template.net/wp-content/uploads/2016/03/15120347/Smiling-Cat-Drawing-Free-Download-PDF.jpg"
+      alt=""
+    />
+
+    <!-- my navigation bar -->
+    <nav>
+      <ul>
+        <li>
+          <a href="../index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="login.html">Login</a>
+        </li>
+
+        <li>
+          <a href="sign_up.html">SignUp</a>
+        </li>
+
+        <li>
+          <a href="rules.html">Rules</a>
+        </li>
+
+        <li>
+          <a href="ranking.html">Ranking</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- ranking section -->
+    <div class="ranking-section">
+      <h2>🏆 Leaderboard 🏆</h2>
+      <!-- table -->
+      <table id="ranking-table" border="1" cellspacing="0" cellpadding="8">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Username</th>
+            <th>Time (s)</th>
+            <th>Tries</th>
+          </tr>
+        </thead>
+        <!-- table body filled by js -->
+        <tbody></tbody>
+      </table>
+    </div>
+    <script src="../js/ranking.js"></script>
+  </body>
+</html>

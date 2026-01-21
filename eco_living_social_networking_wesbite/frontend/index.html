@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoLiving</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">EcoLiving 🌿</div>
+      <div class="nav-links">
+        <button id="nav-home">home</button>
+        <button id="nav-create">create a post</button>
+        <button id="nav-feed">my feed</button>
+        <button id="nav-search-posts">search posts</button>
+        <button id="nav-find-users">find friends</button>
+        <button id="nav-profile">my profile</button>
+        <button id="nav-login">login</button>
+      </div>
+    </nav>
+
+    <div id="message-box" class="hidden"></div>
+
+    <main>
+      <!-- public home -->
+      <section id="public-home-section">
+        <h1>EcoLiving</h1>
+
+        <p class="home-description">
+          EcoLiving is a social networking web service designed to help people
+          share practical sustainability tips for everyday life. From small
+          eco-friendly habits to mindful consumption, users can connect, learn
+          and inspire each other to make a positive environmental impact.
+          <a href="#" id="home-login-link">Log in to explore</a>
+          posts from the community.
+        </p>
+      </section>
+
+      <!-- login -->
+      <section id="login-section" class="hidden">
+        <h2>login</h2>
+        <form id="login-form">
+          <input id="login-username" placeholder="username" />
+          <input id="login-password" type="password" placeholder="password" />
+          <button type="submit">login</button>
+        </form>
+
+        <div class="login-actions">
+          <button type="button" id="show-signup" class="signup-butt">
+            create an account
+          </button>
+        </div>
+      </section>
+
+      <!-- signup -->
+      <section id="signup-section" class="hidden">
+        <h2>create account</h2>
+        <form id="signup-form">
+          <input id="signup-name" placeholder="full name" />
+          <input id="signup-username" placeholder="username" />
+          <input id="signup-email" type="email" placeholder="email" />
+          <input id="signup-password" type="password" placeholder="password" />
+          <input
+            id="signup-confirm"
+            type="password"
+            placeholder="confirm password"
+          />
+          <button type="submit">sign up</button>
+        </form>
+      </section>
+
+      <!-- create post -->
+      <section id="create-post-section" class="hidden">
+        <h2>create a post</h2>
+        <form id="post-form">
+          <textarea
+            id="post-content"
+            placeholder="what's on your mind?"
+            required
+          ></textarea>
+          <button type="submit">post</button>
+        </form>
+      </section>
+
+      <!-- feed -->
+      <section id="feed-section" class="hidden">
+        <h2>my feed</h2>
+        <div id="feed-container"></div>
+      </section>
+
+      <!-- search posts -->
+      <section id="search-posts-section" class="hidden">
+        <h2>search posts</h2>
+        <form id="post-search-form">
+          <input id="post-search-input" placeholder="search content" />
+          <button type="submit">search</button>
+        </form>
+        <div id="post-search-results"></div>
+      </section>
+
+      <!-- find friends -->
+      <section id="find-users-section" class="hidden">
+        <h2>find friends</h2>
+        <form id="user-search-form">
+          <input id="user-search-input" placeholder="search users" />
+          <button type="submit">search</button>
+        </form>
+        <div id="user-search-results"></div>
+      </section>
+
+      <!-- profile -->
+      <section id="profile-section" class="hidden">
+        <h2>my profile</h2>
+        <div id="profile-stats"></div>
+        <h3>following</h3>
+        <div id="profile-following"></div>
+        <h3>followers</h3>
+        <div id="profile-followers"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

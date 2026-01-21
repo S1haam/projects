@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meowmory Game</title>
+
+    <!-- google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- game logo -->
+    <img
+      id="image"
+      class="image"
+      src="https://images.template.net/wp-content/uploads/2016/03/15120347/Smiling-Cat-Drawing-Free-Download-PDF.jpg"
+      alt="smiling cat logo"
+    />
+
+    <!-- my navigation bar -->
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="html/login.html">Login</a>
+        </li>
+
+        <li>
+          <a href="html/sign_up.html">SignUp</a>
+        </li>
+
+        <li>
+          <a href="html/rules.html">Rules</a>
+        </li>
+
+        <li>
+          <a href="html/ranking.html">Ranking</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div id="user-info"></div>
+    <button id="logout-butt" style="display: none">Sign Out</button>
+
+    <!-- shuffle button -->
+    <div
+      id="shuffle-section"
+      style="text-align: center; margin-bottom: 15px; display: none"
+    >
+      <button id="shuffle-butt">Shuffle Cards</button>
+    </div>
+
+    <!-- game -->
+    <div id="game-section">
+      <div id="start-screen">
+        <button id="play-butt">Play Now</button>
+      </div>
+
+      <!-- countdown  -->
+      <div id="countdown"></div>
+
+      <!-- game -->
+      <div id="game-board"></div>
+
+      <!-- timer -->
+      <div
+        id="timer"
+        style="
+          text-align: center;
+          font-size: 20px;
+          margin: 10px;
+          color: #1e90ff;
+        "
+      ></div>
+      <!-- tries -->
+      <p
+        id="tries"
+        style="
+          text-align: center;
+          font-size: 20px;
+          color: #1e90ff;
+          display: none;
+        "
+      ></p>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

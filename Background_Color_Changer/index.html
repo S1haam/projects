@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- tells the browser this is an html5 page -->
+
+<html lang="en">
+  <!-- sets the page language to english -->
+
+  <head>
+    <!-- this section holds info about the page, not stuff the user sees -->
+
+    <meta charset="UTF-8" />
+    <!-- makes sure all letters and symbols show up correctly -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- keeps the page layout looking good on phones and tablets -->
+
+    <title>background color changer</title>
+    <!-- this is what shows up in the browser tab -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- connects the css file that styles the page -->
+  </head>
+
+  <body>
+    <!-- everything inside here is what shows up on the page -->
+
+    <h1>background color changer</h1>
+    <!-- simple title so the user knows what the page does -->
+
+    <button id="change-btn">change color</button>
+    <!-- button the user clicks to switch colors -->
+
+    <p>
+      current color:
+      <span id="color-code">#ffffff</span>
+      <!-- shows the current hex color value -->
+    </p>
+
+    <script src="script.js" defer></script>
+    <!-- connects the javascript file that handles the color changing -->
+  </body>
+</html>
